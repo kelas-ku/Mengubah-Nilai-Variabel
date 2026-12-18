@@ -3,6 +3,8 @@
 
 **Pembelajaran Algoritma dan Pemrograman Menggunakan C++, JavaScript, dan Python**
 
+![Programming Preview](assets/preview.png)
+
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
