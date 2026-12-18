@@ -1,313 +1,292 @@
-# 📘 Mengubah Nilai Variabel
+📘 Mengubah Nilai Variabel
 
-### Memahami Assignment dan Operator Aritmatika dalam C++, JavaScript, dan Python
+Pembelajaran Algoritma dan Pemrograman Menggunakan C++, JavaScript, dan Python
 
-![Programming Preview](assets/preview.png)
+"C++" (https://img.shields.io/badge/C%2B%2B-Programming-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+"JavaScript" (https://img.shields.io/badge/JavaScript-Programming-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+"Python" (https://img.shields.io/badge/Python-Programming-3776AB?style=for-the-badge&logo=python&logoColor=white)
+"Topic" (https://img.shields.io/badge/Topic-Algoritma%20Dasar-blue?style=for-the-badge)
 
-```{=html}
-<p align="center">
-```
-`<img src="https://img.shields.io/badge/Topic-Algoritma%20Dasar-blue?style=for-the-badge" />`{=html}
-`<img src="https://img.shields.io/badge/C%2B%2B-Learning-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />`{=html}
-`<img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white" />`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-Repository pembelajaran algoritma dasar untuk memahami cara mengubah
-nilai variabel menggunakan tiga bahasa pemrograman.
-```{=html}
-</p>
-```
+---
 
-------------------------------------------------------------------------
+👋 Tentang Repository
 
-## 👋 Tentang Repository
+Repository ini berisi materi pembelajaran dasar algoritma dan pemrograman dengan topik Mengubah Nilai Variabel (Assignment dan Operator Aritmatika).
 
-Repository ini berisi contoh program sederhana mengenai **cara mengubah
-nilai variabel (assignment)** menggunakan bahasa pemrograman C++,
-JavaScript, dan Python.
+Materi disajikan menggunakan tiga bahasa pemrograman, yaitu:
 
-Materi ini merupakan bagian dari pembelajaran dasar algoritma dan
-pemrograman yang dirancang agar mudah dipahami oleh pemula.
+- C++
+- JavaScript
+- Python
 
-Melalui contoh program ini, kita akan mempelajari bagaimana sebuah
-variabel dapat diberikan nilai baru, ditambah, dikurangi, dikalikan,
-dibagi, hingga dihitung sisa dan pangkatnya.
+Repository ini dibuat untuk membantu pemula memahami bagaimana sebuah variabel dapat diberikan nilai baru, ditambah, dikurangi, dikalikan, dibagi, serta diubah menggunakan berbagai operator aritmatika.
 
-## 🎯 Tujuan Pembelajaran
+Setiap bahasa pemrograman memiliki aturan penulisan tersendiri, tetapi konsep dasar yang dipelajari tetap sama.
 
-Setelah mempelajari repository ini, pembaca diharapkan mampu:
+🎯 Tujuan Pembelajaran
 
--   Memahami pengertian variabel dan assignment.
--   Mengetahui cara mengubah nilai variabel.
--   Memahami operator aritmatika.
--   Mengenal operator penugasan gabungan (*compound assignment*).
--   Memahami increment dan decrement.
--   Membandingkan penerapan konsep yang sama dalam C++, JavaScript, dan
-    Python.
--   Menjalankan program sederhana secara mandiri.
+Setelah mempelajari materi ini, diharapkan pembaca mampu:
 
-## 📚 Materi yang Dipelajari
+- Memahami pengertian variabel dan assignment.
+- Mengetahui cara mengubah nilai variabel.
+- Memahami penggunaan operator aritmatika.
+- Mengenal compound assignment.
+- Memahami increment dan decrement.
+- Membandingkan implementasi konsep dalam C++, JavaScript, dan Python.
+- Membuat program sederhana secara mandiri.
 
-### 1. Assignment (Penugasan)
+📚 Materi Pembelajaran
 
-Assignment merupakan proses memberikan atau mengganti nilai suatu
-variabel.
+1. Assignment (Penugasan)
+
+Assignment adalah proses memberikan nilai kepada sebuah variabel atau mengganti nilai yang sebelumnya sudah tersimpan.
 
 Contoh menggunakan Python:
 
-``` python
 a = 10
 a = 5
 
 print(a)
-```
 
-Hasil:
+Output:
 
-``` text
 5
-```
 
-Nilai variabel `a` berubah dari 10 menjadi 5.
+Variabel "a" awalnya memiliki nilai 10, kemudian nilainya diubah menjadi 5.
 
-### 2. Operator Aritmatika
+2. Operator Aritmatika
 
-  Operator   Fungsi                                  Contoh
-  ---------- --------------------------------------- --------------
-  `+`        Penjumlahan                             `a = a + 5`
-  `-`        Pengurangan                             `a = a - 5`
-  `*`        Perkalian                               `a = a * 5`
-  `/`        Pembagian                               `a = a / 5`
-  `%`        Sisa pembagian (modulus)                `a = a % 5`
-  `**`       Perpangkatan di Python dan JavaScript   `a = a ** 2`
+Operator aritmatika digunakan untuk melakukan operasi matematika terhadap nilai variabel.
 
-### 3. Compound Assignment
+Operator| Fungsi| Contoh
+"+"| Penjumlahan| "a = a + 5"
+"-"| Pengurangan| "a = a - 5"
+"*"| Perkalian| "a = a * 5"
+"/"| Pembagian| "a = a / 5"
+"%"| Sisa pembagian| "a = a % 5"
+"**"| Perpangkatan| "a = a ** 2"
 
-Operator penugasan gabungan adalah cara singkat untuk mengubah nilai
-variabel.
+3. Compound Assignment
 
-  Penulisan biasa   Penulisan singkat
-  ----------------- -------------------
-  `a = a + 5`       `a += 5`
-  `a = a - 5`       `a -= 5`
-  `a = a * 5`       `a *= 5`
-  `a = a / 5`       `a /= 5`
-  `a = a % 5`       `a %= 5`
-  `a = a ** 2`      `a **= 2`
+Compound assignment merupakan penulisan singkat untuk mengubah nilai variabel menggunakan operator tertentu.
 
-**Catatan:** Operator `**` tersedia di Python dan JavaScript, tetapi
-bukan operator bawaan C++. Dalam C++, perpangkatan dapat dilakukan
-menggunakan fungsi `pow()` dari pustaka `<cmath>`.
+Cara Biasa| Cara Singkat
+"a = a + 5"| "a += 5"
+"a = a - 5"| "a -= 5"
+"a = a * 5"| "a *= 5"
+"a = a / 5"| "a /= 5"
+"a = a % 5"| "a %= 5"
+"a = a ** 2"| "a **= 2"
 
-### 4. Increment dan Decrement
+Catatan: Operator perpangkatan "**" tersedia di Python dan JavaScript, tetapi bukan operator bawaan C++. Dalam C++, perpangkatan dapat dilakukan menggunakan fungsi "pow()" dari pustaka "<cmath>".
 
-**Increment** menambah nilai variabel. Dalam contoh berikut, `umur`
-bertambah satu.
+4. Increment
 
-``` python
+Increment merupakan proses menambah nilai variabel.
+
+Contoh:
+
 umur = 21
 umur += 1
 
 print(umur)
-```
 
-Hasil:
+Output:
 
-``` text
 22
-```
 
-**Decrement** mengurangi nilai variabel. Dalam contoh berikut, `tahun`
-berkurang satu.
+Nilai variabel "umur" bertambah satu dari 21 menjadi 22.
 
-``` python
+5. Decrement
+
+Decrement merupakan proses mengurangi nilai variabel.
+
+Contoh:
+
 tahun = 2027
 tahun -= 1
 
 print(tahun)
-```
 
-Hasil:
+Output:
 
-``` text
 2026
-```
 
-## 📂 Struktur Repository
+Nilai variabel "tahun" berkurang satu dari 2027 menjadi 2026.
 
-``` text
-mengubah-nilai-variabel/
+---
+
+💻 Bahasa Pemrograman yang Digunakan
+
+C++
+
+C++ merupakan bahasa pemrograman yang banyak digunakan untuk mempelajari algoritma, struktur data, dan pemrograman tingkat lanjut.
+
+"C++" (https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+JavaScript
+
+JavaScript merupakan bahasa pemrograman yang banyak digunakan dalam pengembangan website dan aplikasi interaktif.
+
+"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+Python
+
+Python merupakan bahasa pemrograman dengan sintaks sederhana sehingga cocok digunakan untuk mempelajari dasar-dasar pemrograman.
+
+"Python" (https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+---
+
+📂 Struktur Repository
+
+Mengubah-Nilai-Variabel/
 │
 ├── README.md
+│
 ├── mengubah-nilai-variabel.cpp
+│
 ├── mengubah-nilai-variabel.js
+│
 ├── mengubah-nilai-variabel.py
 │
 └── assets/
     └── preview.png
-```
 
-  File                            Keterangan
-  ------------------------------- ---------------------------------------
-  `mengubah-nilai-variabel.cpp`   Contoh program menggunakan C++
-  `mengubah-nilai-variabel.js`    Contoh program menggunakan JavaScript
-  `mengubah-nilai-variabel.py`    Contoh program menggunakan Python
-  `README.md`                     Dokumentasi dan panduan pembelajaran
-  `assets/preview.png`            Gambar ilustrasi repository
+Keterangan File
 
-## 💻 Cara Menjalankan Program
+Nama File| Deskripsi
+"README.md"| Dokumentasi repository
+"mengubah-nilai-variabel.cpp"| Source code C++
+"mengubah-nilai-variabel.js"| Source code JavaScript
+"mengubah-nilai-variabel.py"| Source code Python
+"assets/preview.png"| Gambar ilustrasi repository
 
-Pilih bahasa pemrograman yang ingin dipelajari.
+---
 
-### A. C++
+⚙️ Cara Menjalankan Program
 
-**Persyaratan:** Compiler C++ seperti GCC atau MinGW.
+Pilih bahasa pemrograman yang ingin dijalankan.
+
+1. Menjalankan C++
+
+Persyaratan: GCC atau compiler C++ lainnya.
 
 Kompilasi program:
 
-``` bash
 g++ mengubah-nilai-variabel.cpp -o program
-```
 
 Jalankan di Linux:
 
-``` bash
 ./program
-```
 
 Jalankan di Windows:
 
-``` powershell
 .\program.exe
-```
 
-### B. JavaScript
+2. Menjalankan JavaScript
 
-**Persyaratan:** Node.js.
+Persyaratan: Node.js.
 
 Jalankan perintah:
 
-``` bash
 node mengubah-nilai-variabel.js
-```
 
-### C. Python
+3. Menjalankan Python
 
-**Persyaratan:** Python 3.
+Persyaratan: Python 3.
 
 Jalankan perintah:
 
-``` bash
 python mengubah-nilai-variabel.py
-```
 
-Pada beberapa sistem Linux, gunakan:
+Jika menggunakan Linux:
 
-``` bash
 python3 mengubah-nilai-variabel.py
-```
 
-## 🧠 Perbedaan Ketiga Bahasa Pemrograman
+---
 
-  -----------------------------------------------------------------------
-  Aspek             C++               JavaScript        Python
-  ----------------- ----------------- ----------------- -----------------
-  Deklarasi         `int`, `float`,   `let`, `const`,   Langsung
-  variabel          dan tipe lainnya  atau `var`        memberikan nilai
+🧠 Perbandingan Ketiga Bahasa
 
-  Penjumlahan       `+=`              `+=`              `+=`
-  gabungan                                              
+Konsep| C++| JavaScript| Python
+Deklarasi variabel| "int", "float"| "let", "const", "var"| Langsung memberikan nilai
+Penjumlahan| "+="| "+="| "+="
+Pengurangan| "-="| "-="| "-="
+Perkalian| "*="| "*="| "*="
+Pembagian| "/="| "/="| "/="
+Modulus| "%="| "%="| "%="
+Perpangkatan| "pow()"| "**"| "**"
 
-  Pengurangan       `-=`              `-=`              `-=`
-  gabungan                                              
+---
 
-  Perkalian         `*=`              `*=`              `*=`
-  gabungan                                              
+📝 Latihan Mandiri
 
-  Pembagian         `/=`              `/=`              `/=`
-  gabungan                                              
+Untuk menguji pemahaman, cobalah menyelesaikan latihan berikut:
 
-  Modulus gabungan  `%=`              `%=`              `%=`
+1. Buat variabel dengan nilai awal 10.
+2. Tambahkan nilai variabel sebanyak 5.
+3. Kurangi nilai variabel sebanyak 3.
+4. Kalikan nilai variabel dengan 2.
+5. Bagikan nilai variabel dengan 4.
+6. Hitung sisa pembagian dengan 3.
+7. Buat operasi perpangkatan.
+8. Praktikkan setiap operasi menggunakan dua cara penulisan jika didukung oleh bahasa yang digunakan.
 
-  Perpangkatan      Tidak tersedia    `**=`             `**=`
-  gabungan          langsung                            
-  -----------------------------------------------------------------------
+Tantangan: Kerjakan semua latihan menggunakan C++, JavaScript, dan Python.
 
-## 📝 Latihan Mandiri
+---
 
-Cobalah latihan berikut untuk menguji pemahaman:
+⚠️ Catatan Source Code
 
-1.  Buat variabel dengan nilai awal 10.
-2.  Tambahkan nilainya sebanyak 5.
-3.  Kurangi nilainya sebanyak 3.
-4.  Kalikan nilainya dengan 2.
-5.  Bagikan nilainya dengan 4.
-6.  Hitung sisa pembagian dengan 3.
-7.  Buat operasi perpangkatan.
-8.  Praktikkan operasi yang mendukung dua cara penulisan: cara biasa dan
-    compound assignment.
+Beberapa bagian dari file program yang disertakan masih memiliki ketidaksesuaian yang dapat dijadikan bahan evaluasi pembelajaran:
 
-Kerjakan latihan menggunakan ketiga bahasa pemrograman yang tersedia.
+- JavaScript: Kedua baris output menggunakan variabel "tahun". Baris output pertama kemungkinan dimaksudkan untuk menampilkan variabel "umur".
+- Python: Contoh pertama pada bagian perkalian menggunakan operator "/", bukan "*".
+- C++: Penjelasan operator aritmatika tersedia melalui komentar, sedangkan contoh program yang dieksekusi berfokus pada increment dan decrement.
 
-## ⚠️ Catatan terhadap Source Code
+Catatan ini disertakan agar pembaca dapat memahami perbedaan antara penjelasan materi dan implementasi aktual dalam source code.
 
-Dokumentasi ini menjelaskan konsep materi, sedangkan beberapa bagian
-source code yang disertakan masih dapat diperbaiki:
+---
 
--   Pada file JavaScript, kedua baris output menggunakan variabel
-    `tahun`. Baris output pertama kemungkinan dimaksudkan untuk
-    menampilkan `umur`.
--   Pada file Python, bagian yang diberi komentar `Perkalian`
-    menggunakan operator pembagian (`/`) pada contoh pertama.
--   File C++ berisi penjelasan operator melalui komentar serta contoh
-    increment dan decrement. Contoh eksekusi seluruh operator belum
-    ditampilkan seperti pada file Python.
+🌱 Manfaat Mempelajari Materi Ini
 
-Catatan tersebut dipertahankan agar pembaca dapat membedakan penjelasan
-konsep dengan implementasi aktual dalam file sumber.
+Memahami perubahan nilai variabel merupakan salah satu fondasi penting dalam pemrograman.
 
-## 🌱 Mengapa Materi Ini Penting?
+Materi ini akan menjadi dasar untuk mempelajari konsep berikutnya, seperti:
 
-Memahami perubahan nilai variabel merupakan salah satu fondasi penting
-dalam pemrograman. Konsep ini akan sering digunakan ketika mempelajari:
+- Algoritma dan logika pemrograman.
+- Percabangan (conditional statement).
+- Perulangan (looping).
+- Pengolahan data.
+- Struktur data.
+- Pengembangan aplikasi.
 
--   Algoritma dan logika pemrograman.
--   Pengolahan data.
--   Perulangan (*looping*).
--   Percabangan (*conditional statement*).
--   Pembuatan aplikasi.
--   Pengembangan perangkat lunak.
+---
 
-Mulailah dari konsep sederhana, pahami prosesnya, kemudian kembangkan
-kemampuan melalui latihan.
+🤝 Kontribusi
 
-## 🤝 Kontribusi
+Repository ini dibuat sebagai media pembelajaran dasar pemrograman.
 
-Repository ini dibuat sebagai media pembelajaran. Saran, masukan,
-koreksi, dan pengembangan materi sangat terbuka.
+Saran, masukan, koreksi, dan pengembangan materi sangat terbuka.
 
-Jika menemukan kesalahan atau memiliki ide pengembangan, silakan buat
-*Issue* atau *Pull Request*.
+Jika menemukan kesalahan atau memiliki ide pengembangan, silakan membuat Issue atau Pull Request melalui GitHub.
 
-## 📄 Lisensi
+---
 
-Materi ini disediakan untuk tujuan pembelajaran. Ketentuan penggunaan
-dan distribusi dapat disesuaikan dengan lisensi yang ditambahkan pada
-repository.
+📄 Lisensi
 
-------------------------------------------------------------------------
+Materi ini ditujukan untuk keperluan pembelajaran dan pengembangan pengetahuan di bidang algoritma dan pemrograman.
 
-```{=html}
-<p align="center">
-```
-`<b>`{=html}Belajar • Memahami • Mempraktikkan •
-Mengembangkan`</b>`{=html} `<br>`{=html} `<i>`{=html}One concept at a
-time, one step closer to becoming a programmer.`</i>`{=html}
-```{=html}
-</p>
-```
+---
+
+⭐ Penutup
+
+Terima kasih telah mengunjungi repository ini!
+
+Semoga materi sederhana ini dapat membantu memahami dasar-dasar pemrograman dan menjadi langkah awal untuk mempelajari konsep yang lebih kompleks.
+
+Belajar dari dasar. Pahami logikanya. Praktikkan kodenya. Terus berkembang.
+
+---
+
+Happy Coding! 💻🚀
